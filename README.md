@@ -1,1 +1,4 @@
 # Student-Marks-Analysis-Ranking
+Tech Stack: Excel, Data Analysis
+
+Collected, organized, and analyzed student marks data to evaluate academic performance and identify performance trends across subjects and classes. Developed an automated Excel-based ranking system using functions such as RANK, IF, VLOOKUP, and nested formulas to classify students into performance categories like First Class, Second Class, and Distinction. Improved efficiency by automating calculations and reporting processes through Pivot Tables, Conditional Formatting, Data Validation, and advanced Excel features. Performed statistical analysis and error-checking techniques to ensure data accuracy and consistency. Designed interactive dashboards, charts, and reports to visualize student performance trends and generate actionable insights for academic evaluation and decision-making.
